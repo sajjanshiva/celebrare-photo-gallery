@@ -55,10 +55,10 @@ src/
 │   ├── SearchBar.jsx
 │   ├── Gallery.jsx
 │   └── PhotoCard.jsx
-│
+
 ├── hooks
 │   └── useFetchPhotos.js
-│
+
 ├── reducer
 │   └── favouritesReducer.js
 │
